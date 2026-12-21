@@ -11,6 +11,7 @@ I am a software engineer passionate about iOS development and everything related
 
 ## My libraries and samples
 
+- [Logic Pro X MCP](https://github.com/SergeyPetrachkov/LogicProX-MCP) - MCP for musicians who use Logic Pro X
 - [AsyncPoller<T>](https://github.com/SergeyPetrachkov/AsyncPoller) - Polling mechanism that's powered by Swift Concurrency
 - [CorporateTestflight](https://github.com/SergeyPetrachkov/CorporateTestflight) - A project for my Swift Concurrency workshop
 - [ReaderWriterPlayground](https://github.com/SergeyPetrachkov/ReaderWriterProblemPlayground) - A "knowledge-bank" project for the reader-writer problem
